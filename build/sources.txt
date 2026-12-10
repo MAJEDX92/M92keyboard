@@ -1,0 +1,7 @@
+src/com/m92/keyboard/MainActivity.java
+src/com/m92/keyboard/M92KeyboardService.java
+src/com/m92/keyboard/TextTools.java
+src/com/m92/keyboard/KeyboardSettingsEngine.java
+src/com/m92/keyboard/EmojiAndGifData.java
+src/com/m92/keyboard/UpdateManager.java
+build/gen/com/m92/keyboard/R.java
